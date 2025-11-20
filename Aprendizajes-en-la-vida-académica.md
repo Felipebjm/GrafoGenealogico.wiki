@@ -1,0 +1,2 @@
+Jose Daniel Vargas Gómez:
+Durante la realización de este proyecto lo que más aprendí fue a la hora de realizar un grafo con los diferentes métodos y atributos que requerían, en este caso para la parte de familiares con el árbol genealógico. También a usar mejor la programación orientada a objetos fue útil para así solo crear una clase persona y que los diferentes miembros de la familiar fueran instancias de esta misma clase, que a su vez funcionaria como nodos para el grafo.
