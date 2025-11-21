@@ -34,3 +34,58 @@ MapaControl
 • Interacción con nodos
 • Renderizado 2D
 • Navegación visual
+
+Capa de Lógica de Negocio
+GrafoPersonas
+Propiedades:
+• ObservableCollection<Persona> Personas
+• Dictionary<Guid, List<Guid>> Adyacencias
+
+Métodos Principales:
+• AgregarPersona(Persona)
+• AgregarRelacionBidireccional()
+• BuscarPersonaPorNombre(string)
+• BuscarPersonaPorId(Guid)
+• BuscarPersonaPorCedula(int)
+• ObtenerPersonasRelacionadas()
+• CalcularDistanciasConVecinos()
+• ObtenerParMasCercano()
+• ObtenerParMasLejano()
+• CalcularDistanciaPromedio()
+ 
+EstadisticasFamilia
+Propiedades:
+• List<Persona> _personas
+
+Clases Internas:
+• ParDistancia
+• EstadisticasCalculadas
+
+Métodos:
+• AgregarPersona(Persona)
+• RemoverPersona(string)
+• CalcularEstadisticas()
+• ObtenerPersonas()
+• ContarPersonas()
+
+Capa de Modelo de Datos
+Persona
+Propiedades Básicas:
+• string Id (GUID generado)
+• string Nombre
+• string Apellido
+• int Cedula
+• DateTime FechaNacimiento
+• DateTime? FechaFallecimiento
+• double PosicionX, PosicionY
+• string? RutaFoto
+• string? LugarNacimiento
+
+Propiedades Calculadas:
+• bool EstaVivo
+• int Edad
+• string NombreCompleto
+
+Métodos:
+• CalcularDistancia(Persona) : double
+• ToString() : string
