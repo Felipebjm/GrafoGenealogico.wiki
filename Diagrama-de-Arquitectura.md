@@ -1,4 +1,4 @@
-Capa de Presentación (WPF)
+-Capa de Presentación (WPF)
 MainWindow
 • Navegación principal
 • Coordinación de vistas
@@ -35,7 +35,7 @@ MapaControl
 • Renderizado 2D
 • Navegación visual
 
-Capa de Lógica de Negocio
+-Capa de Lógica de Negocio
 GrafoPersonas
 Propiedades:
 • ObservableCollection<Persona> Personas
@@ -68,7 +68,7 @@ Métodos:
 • ObtenerPersonas()
 • ContarPersonas()
 
-Capa de Modelo de Datos
+-Capa de Modelo de Datos
 Persona
 Propiedades Básicas:
 • string Id (GUID generado)
@@ -89,3 +89,5 @@ Propiedades Calculadas:
 Métodos:
 • CalcularDistancia(Persona) : double
 • ToString() : string
+
+
