@@ -1,28 +1,4 @@
-bc.. 
 
-┌─────────────────┐    navegar    ┌───────────────────────────┐
-│   MainWindow    │─────────────▶│       UserControls        │
-│                 │               │                           │
-│ • Coordinación  │               │ • AgregarFamiliarCtrl     │
-│ • Estado global │               │ • EstadisticasCtrl        │
-│ • Navegación    │               │ • MapaControl             │
-└─────────────────┘               └───────────────────────────┘
-         │                                      │
-         │ inyecta                              │ interactúa
-         ▼                                      ▼
-┌─────────────────┐    gestiona    ┌───────────────────────────┐
-│  GrafoPersonas  │ ─────────────▶│          Persona           │
-│                 │                │                           │
-│ • Colecciones   │                │ • Datos                   │
-│ • Relaciones    │                │ • Cálculos                │
-│ • Algoritmos    │                │ • Validación              │
-└─────────────────┘                └───────────────────────────┘
-         │                                      ▲
-         │ calcula                              │
-         ▼                                      │
-┌───────────────────────────┐     utiliza      ─┘
-│     EstadisticasFamilia   │
-│ • Métricas                │
-│ • Análisis                │
-│ • Reportes                │
-└───────────────────────────┘
+
+
+<img width="2338" height="2603" alt="Diagrama de Arqui" src="https://github.com/user-attachments/assets/7107fef2-78e2-488c-9452-177ee987b459" />
