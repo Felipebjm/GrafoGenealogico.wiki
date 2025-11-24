@@ -59,6 +59,56 @@ Cuando haya seleccionado la foto, aparecerá una previsualización. Si la foto n
 
 <img width="279" height="213" alt="image" src="https://github.com/user-attachments/assets/017ac2d0-d122-4908-b857-2b4a3dd14fea" />
 
+5. Agregar familiar
+
+Una vez completados los pasos anteriores, presione el botón "agregar" y su familiar será agregado al árbol. 
+
+<img width="202" height="57" alt="image" src="https://github.com/user-attachments/assets/786255a3-d2f6-43ea-9e14-d484f875628e" />
+
+
+Recibirá un mensaje de confirmación cuando haya sido creado
+Si algún dato no se ingresó o se ingresó un tipo de dato incorrecto, recibirá un mensaje de error
+
+## Crear relación
+
+Una vez creado un familiar, puede relacionarlo con otro
+
+Los familiares aparecerán en una list box
+
+<img width="497" height="135" alt="image" src="https://github.com/user-attachments/assets/a08e3f8d-b92e-4d98-bfb8-50030d58c606" />
+
+Debe seleccionar el familiar con el que quiere relacionarlo y presionar el botón "Contectar familiar", recibirá un mensaje de confirmación
+
+## Mapa
+
+Puede acceder a esta sección presionando el siguiente botón del panel lateral:
+
+<img width="192" height="139" alt="image" src="https://github.com/user-attachments/assets/90a14247-a8f3-445f-a8cb-c89968a0f3c2" />
+
+En este mapa, verá una foto de las personas sobre su lugar de residencia y unas lineas que simbolizan la conexión directa
+
+<img width="709" height="479" alt="image" src="https://github.com/user-attachments/assets/fa337b33-168d-4656-94a7-237ef79a983a" />
+
+Al hacer click sobre una foto, verá la distancia de esa persona con respecto a las otras. 
+
+<img width="653" height="429" alt="image" src="https://github.com/user-attachments/assets/46da8e4f-ce4e-407d-a77d-fc20b73c818e" />
+
+## Estadísticas 
+
+Acceda a esta sección presionando el siguiente botón:
+
+<img width="190" height="156" alt="image" src="https://github.com/user-attachments/assets/d040d575-452d-4e0e-bcf1-5125fb66203b" />
+
+Aquí podrá ver:
+* Par más cercano
+* Par más lejano
+* Distancia promedio
+
+<img width="615" height="164" alt="image" src="https://github.com/user-attachments/assets/5c17b869-f411-4b15-9fb9-8a63fe480892" />
+
+
+
+
 
 
 
