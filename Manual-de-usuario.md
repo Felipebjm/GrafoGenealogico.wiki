@@ -39,6 +39,27 @@ Importante: Si su familiar falleció, marque la casilla y escriba su año de fal
 
 <img width="437" height="108" alt="image" src="https://github.com/user-attachments/assets/ab43dfe8-2db9-4aae-808c-0357d58078b8" />
 
+3. Ubicación 
+
+Debe presionar el siguiente botón, el cuál abrirá una ventana emergente donde debe de hacer click en el lugar de residencia
+
+<img width="348" height="74" alt="image" src="https://github.com/user-attachments/assets/6b79a911-d6c8-495d-9284-a3efe95548fd" />
+
+<img width="787" height="522" alt="image" src="https://github.com/user-attachments/assets/35c25ecb-6667-4cea-9d7b-284cda04395a" />
+
+Al hacer click en el mapa, la ventana se cerrará automáticamente
+
+4. Agregar foto
+
+Al presionar el botón "Seleccionar foto" se abrirá el explorador, debe de seleccionar la foto correspondiente
+
+<img width="277" height="211" alt="image" src="https://github.com/user-attachments/assets/a8c438f2-7aca-4c26-b560-446f7de2cf01" />
+
+Cuando haya seleccionado la foto, aparecerá una previsualización. Si la foto no es la correcta, simplemente repita el paso y seleccione la correcta
+
+<img width="279" height="213" alt="image" src="https://github.com/user-attachments/assets/017ac2d0-d122-4908-b857-2b4a3dd14fea" />
+
+
 
 
 
