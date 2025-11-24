@@ -1,1 +1,6 @@
+Diagrama de Arquitectura
+
 <img width="1247" height="1388" alt="Diagrama de Arqui (1)" src="https://github.com/user-attachments/assets/94d58e61-2303-45a5-8976-7facf8df5d01" />
+
+
+Explicación
