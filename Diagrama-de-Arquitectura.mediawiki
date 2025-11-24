@@ -1,9 +1,9 @@
-## Diagrama de Arquitectura
+Diagrama de Arquitectura
 
 <img width="973" height="1280" alt="1-e7bdfc73" src="https://github.com/user-attachments/assets/b20fe38c-9119-425c-b8a5-2fbe5d00731c" />
 
 
-## Explicación
+Explicación
 
 
 
