@@ -1,7 +1,10 @@
 Diagrama de Arquitectura
 
-[WhatsApp Image 2025-11-23 at 17 56 51](https://github.com/user-attachments/assets/2b76ee9f-dfbe-4df1-a51b-410776a08b39)
+<img width="973" height="1280" alt="1-e7bdfc73" src="https://github.com/user-attachments/assets/b20fe38c-9119-425c-b8a5-2fbe5d00731c" />
+
 
 Explicación grafica
 
-[WhatsApp Image 2025-11-23 at 17 57 08](https://github.com/user-attachments/assets/b7079a6f-c95a-4449-a2b8-266502c9e704)
+
+
+<img width="1280" height="990" alt="2-e7bdfc73" src="https://github.com/user-attachments/assets/32287466-d001-4e52-9ff3-1742de1ccd9f" />
